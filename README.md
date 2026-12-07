@@ -33,3 +33,7 @@ I monitor a Node.js web app hosted on Azure App Service using Azure Monitor and 
 2. Querying application logs with KQL.
 3. Creating Azure Monitor alerts.
 4. Building an Azure monitoring dashboard.
+
+## Dashboard Screenshot
+
+![MonitorIt Azure Dashboard](docs/dashboard.png)
